@@ -1,5 +1,5 @@
-int[] reqemler = { 10, 20, 30, 40, 50, 60 };
-int axtar = 50;
+int[] reqemler = { 11, 22, 33, 44, 55 };
+int axtar = 44;
 int netice = -1;
 
 for (int i = 0; i < reqemler.Length; i++)
@@ -13,4 +13,4 @@ for (int i = 0; i < reqemler.Length; i++)
 
 Console.WriteLine(netice);
 
-// Cavab: 4
+// Cavab: 3

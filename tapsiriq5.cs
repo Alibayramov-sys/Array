@@ -9,4 +9,4 @@ while (n > 0)
 
 Console.WriteLine(say);
 
-// Input: 23452, Output: 5
+// Input: 8071, Output: 4
